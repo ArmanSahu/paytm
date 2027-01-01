@@ -4,6 +4,7 @@ import v1Router from './src/app/v1router.js'
 
 
 const app = express();
+app.use(express.json());
 const PORT = port;
 
 app.use("/api/v1",v1Router);
